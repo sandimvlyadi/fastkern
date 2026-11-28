@@ -126,7 +126,7 @@ services:
       start_period: 120s
 
   db:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     restart: unless-stopped
     logging: *logging
     environment:
