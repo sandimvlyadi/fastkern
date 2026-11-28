@@ -90,7 +90,7 @@ services:
   #   docker compose --profile clamav up -d clamav
   clamav:
     profiles: ["clamav"]
-    image: clamav/clamav:1.5.4
+    image: clamav/clamav:1.5.5
     healthcheck:
       test: ["CMD-SHELL", "clamdcheck.sh || exit 1"]
       interval: 30s

@@ -113,7 +113,7 @@ services:
   # Optional malware scanner, only for MALWARE_SCAN_BACKEND=clamav: add `--profile clamav`.
   clamav:
     profiles: ["clamav"]
-    image: clamav/clamav:1.5.4
+    image: clamav/clamav:1.5.5
     restart: unless-stopped
     logging: *logging
     networks:
